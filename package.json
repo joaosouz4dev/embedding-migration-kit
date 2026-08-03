@@ -1,0 +1,22 @@
+{
+  "name": "embedding-migration-kit",
+  "version": "1.0.0",
+  "description": "Kit de migracao incremental de embeddings: versionamento do vetor, backfill retomavel, escrita dupla e harness de paridade.",
+  "type": "module",
+  "license": "MIT",
+  "author": "João Victor Souza",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "demo": "node src/demo.js",
+    "test": "node --test src/migration.test.js"
+  },
+  "keywords": [
+    "embeddings",
+    "rag",
+    "vector-search",
+    "migration",
+    "backfill"
+  ]
+}
